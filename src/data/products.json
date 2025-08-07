@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "title": "עוגת וניל קונפטי",
+    "description": "  עוגת וניל קונפטי עם שכבות קצפת וניל עם ציפוי סוכריות צבעוניות",
+    "price": 340,
+    "image": "/images/Confetti cake.jpeg",
+    "category": "cakes"
+  },
+  {
+    "id": 2,
+    "title": "5 עוגיות שוקולד צ'יפס",
+    "description": "עוגיות שוקולד צ'יפס פריכות",
+    "price": 40,
+    "image": "/images/Chocolate chip cookies.jpg",
+    "category": "cookies"
+  },
+  {
+    "id": 3,
+    "title": "קאפקייק שוקולד נוטלה",
+    "description": "קאפקייק שוקולד במילוי קרם נוטלה וקצפת שוקולד ",
+    "price": 12,
+    "image": "/images/Chocolate cupcakes.jpg",
+    "category": "cupcakes"
+  },
+  {
+    "id": 4,
+    "title": "מארז יום הולדת",
+    "description": "מארז עם מגוון קינוחים מתוקים",
+    "price": 250,
+    "image": "/images/birthday.jpg",
+    "category": "packages"
+  },
+  {
+    "id": 5,
+    "title": "מארז מקרונים",
+    "description": "מארז של 6 מקרונים בטעמים שונים",
+    "price": 40,
+    "image": "/images/Macarons.jpg",
+    "category": ["cookies", "packages"]
+  },
+  {
+    "id": 6,
+    "title": "עוגת גבינה ",
+    "description": "עוגת גבינה אפויה עם פירות יער",
+    "price": 260,
+    "image": "/images/cheesecake.jpeg",
+    "category": "cakes"
+  },
+  {
+    "id": 7,
+    "title": "מארז ליום שישי",
+    "description": "מארז הכולל עוגת שמרים, עוגיות אלפחורס וריבת תות",
+    "price": 160,
+    "image": "/images/Friday.jpg",
+    "category": "packages"
+  },
+  {
+    "id": 8,
+    "title": "soft cookies",
+    "description": "מארז של 6 עוגיות soft cookies",
+    "price": 100,
+    "image": "/images/soft cookies.avif",
+    "category": ["cookies", "packages"]
+  },
+  {
+    "id": 9,
+    "title": "פאי לימון",
+    "description": "פאי לימון עם מרנג",
+    "price": 210,
+    "image": "/images/Lemon pie.jpg",
+    "category": "cakes"
+  },
+  {
+    "id": 10,
+    "title": "עוגת שושנים ",
+    "description": "שושני שמרים ממולאים בשוקולד נוטלה",
+    "price": 120,
+    "image": "/images/Danish.jpeg",
+    "category": "cakes"
+  },
+  {
+    "id": 11,
+    "title": "אלפחורס",
+    "description": "מארז של 10 עוגיות אלפחורס",
+    "price": 100,
+    "image": "/images/Alfajores.jpg",
+    "category": ["cookies", "packages"]
+  },
+  {
+    "id": 12,
+    "title": "מארז קאפקייס",
+    "description": "מארז של 12 קאפקייס מעוצבים ליום האהבה",
+    "price": 120,
+    "image": "/images/Love cupcakes.jpg",
+    "category": ["cupcakes", "packages"]
+  },
+  {
+    "id": 13,
+    "title": "קאפקייק וניל",
+    "description": "קאפקייק וניל במילוי קרם וניל וקצפת וניל",
+    "price": 12,
+    "image": "/images/Vanilla cupcakes.jpg",
+    "category": "cupcakes"
+  },
+  {
+    "id": 14,
+    "title": "מגולגלות קינדר",
+    "description": "מארז של מגולגלות קינדר",
+    "price": 35,
+    "image": "/images/Kinder rolled up.jpg",
+    "category": ["cookies", "packages"]
+  }
+
+
+
+
+
+
+
+
+
+
+]
